@@ -44,7 +44,7 @@ export default function CredoresDevedoresMetricsTableView({ data, isLoading }: P
       }
     >
       {data.map((client) => (
-        <CredoresDevedoresMetricsTableViewRow key={client.name} client={client} />
+        <CredoresDevedoresMetricsTableViewRow key={client.id} client={client} />
       ))}
     </Table>
   )
